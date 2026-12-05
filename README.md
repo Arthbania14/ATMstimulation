@@ -104,6 +104,4 @@ These values are set in the `main` method of `ATM.java` and `ATMGui.java`.
 - Fund transfer and PIN change
 - Daily withdrawal limit and a full statement export
 
-## Author
-
-[Your Name] – [Your Enrollment No.], [University]
+## GALGOTIAS UNIVERSITY 
